@@ -4,9 +4,17 @@ type: Task
 projects: ["INFRAVISTA/1"]
 body:
   - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: The problem or goal behind this task.
+    validations:
+      required: true
+  - type: textarea
     id: what
     attributes:
-      label: What and why
+      label: What
+      description: What needs to be done.
     validations:
       required: true
   - type: textarea
