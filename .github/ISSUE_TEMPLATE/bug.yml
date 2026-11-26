@@ -28,10 +28,11 @@ body:
     id: environment
     attributes:
       label: Environment
+      multiple: true
       options:
+        - dev
         - int
         - prod
-        - int and prod
         - local
     validations:
       required: true
