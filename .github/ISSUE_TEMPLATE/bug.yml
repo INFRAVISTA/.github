@@ -7,7 +7,7 @@ body:
     id: what-happened
     attributes:
       label: What happened?
-      description: What happens, and what should happen instead.
+      description: What happens, and what should happen.
       placeholder: The site page shows no alarms, but the site has an active alarm.
     validations:
       required: true
@@ -23,6 +23,16 @@ body:
         - prod
     validations:
       required: true
+  - type: dropdown
+    id: tenant
+    attributes:
+      label: Tenant
+      multiple: true
+      options:
+        - TE-DE
+        - SW-CH
+        - DT-DE-Pilot
+        - IN-ShowCase
   - type: textarea
     id: steps
     attributes:
@@ -36,5 +46,5 @@ body:
     id: logs
     attributes:
       label: Logs
-      description: Error messages or log lines, with the time if possible.
+      description: Error messages or log lines.
       render: shell
