@@ -33,6 +33,7 @@ body:
         - SW-CH
         - DT-DE-Pilot
         - IN-ShowCase
+        - All
   - type: textarea
     id: steps
     attributes:
